@@ -1,5 +1,5 @@
 package entity;
-
+/// creating a PR
 public class Patient extends Person {
     private int age;
     public Patient(int id, String name, int age) {
